@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Filter six recordings by artist, read a listening note and watch the official music video.">
+    <title>Songs | Iconic Voices</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/filter.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="index.html"><span class="record-mark" aria-hidden="true"></span>Iconic Voices</a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="artists.html">Artists</a>
+                <a href="songs.html" aria-current="page">Songs</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" class="wrap" tabindex="-1">
+        <h1 class="page-title">The songs</h1>
+        <p class="songs-intro">Pick a track, read its listening note, then open the official video to hear it for yourself.</p>
+
+        <div class="filter-bar">
+            <div id="filter-control" hidden>
+                <label for="artist-filter">Filter by artist</label>
+                <select id="artist-filter">
+                    <option value="all">All artists</option>
+                    <option value="Whitney Houston">Whitney Houston</option>
+                    <option value="Bruno Mars">Bruno Mars</option>
+                </select>
+            </div>
+            <p id="song-count" role="status">6 songs</p>
+        </div>
+
+        <div class="song-list">
+            <article class="song" id="how-will-i-know" data-artist="Whitney Houston">
+                <div>
+                    <p class="artist-name">Whitney Houston</p>
+                    <h2>How Will I Know</h2>
+                    <p class="album">1985 · <i>Whitney Houston</i></p>
+                </div>
+                <div>
+                    <p>In the chorus, Houston sings a question and the backing voices answer. Listen once for her lead, then again for the singers behind her.</p>
+                    <a class="text-link" href="https://www.youtube.com/watch?v=m3-hY-hlhBg" aria-label="Watch on YouTube, How Will I Know by Whitney Houston">Watch on YouTube</a>
+                </div>
+            </article>
+
+            <article class="song" id="i-wanna-dance" data-artist="Whitney Houston">
+                <div>
+                    <p class="artist-name">Whitney Houston</p>
+                    <h2>I Wanna Dance with Somebody (Who Loves Me)</h2>
+                    <p class="album">1987 · <i>Whitney</i></p>
+                </div>
+                <div>
+                    <p>The verse sits low in her range. Follow her voice as it climbs into the chorus while the dance beat keeps the same pace.</p>
+                    <a class="text-link" href="https://www.youtube.com/watch?v=eH3giaIzONA" aria-label="Watch on YouTube, I Wanna Dance with Somebody (Who Loves Me) by Whitney Houston">Watch on YouTube</a>
+                </div>
+            </article>
+
+            <article class="song" id="i-will-always-love-you" data-artist="Whitney Houston">
+                <div>
+                    <p class="artist-name">Whitney Houston</p>
+                    <h2>I Will Always Love You</h2>
+                    <p class="album">1992 · <i>The Bodyguard soundtrack</i></p>
+                </div>
+                <div>
+                    <p>The opening gives you just her voice. Later, a short silence and a single drum hit set up the return of the chorus. Listen for how different that same melody feels.</p>
+                    <a class="text-link" href="https://www.youtube.com/watch?v=3JWTaaS7LdU" aria-label="Watch on YouTube, I Will Always Love You by Whitney Houston">Watch on YouTube</a>
+                </div>
+            </article>
+
+            <article class="song" id="just-the-way-you-are" data-artist="Bruno Mars">
+                <div>
+                    <p class="artist-name">Bruno Mars</p>
+                    <h2>Just the Way You Are</h2>
+                    <p class="album">2010 · <i>Doo-Wops &amp; Hooligans</i></p>
+                </div>
+                <div>
+                    <p>The piano repeats a short pattern under the singing. Try following it into the chorus while Mars stretches the ends of his lines.</p>
+                    <a class="text-link" href="https://www.youtube.com/watch?v=LjhCEhWiKXk" aria-label="Watch on YouTube, Just the Way You Are by Bruno Mars">Watch on YouTube</a>
+                </div>
+            </article>
+
+            <article class="song" id="locked-out-of-heaven" data-artist="Bruno Mars">
+                <div>
+                    <p class="artist-name">Bruno Mars</p>
+                    <h2>Locked Out of Heaven</h2>
+                    <p class="album">2012 · <i>Unorthodox Jukebox</i></p>
+                </div>
+                <div>
+                    <p>Tap along with the short guitar chords in the verse. When the chorus arrives, the longer vocal notes change the feel of that same beat.</p>
+                    <a class="text-link" href="https://www.youtube.com/watch?v=e-fA-gBCkj0" aria-label="Watch on YouTube, Locked Out of Heaven by Bruno Mars">Watch on YouTube</a>
+                </div>
+            </article>
+
+            <article class="song" id="24k-magic" data-artist="Bruno Mars">
+                <div>
+                    <p class="artist-name">Bruno Mars</p>
+                    <h2>24K Magic</h2>
+                    <p class="album">2016 · <i>24K Magic</i></p>
+                </div>
+                <div>
+                    <p>An electronic-sounding voice opens the track. When the bass comes in, listen for the gaps between Mars’s short phrases and how the backing voices fill them.</p>
+                    <a class="text-link" href="https://www.youtube.com/watch?v=UqyT8IEBkvY" aria-label="Watch on YouTube, 24K Magic by Bruno Mars">Watch on YouTube</a>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="wrap footer-inner">
+            <span>Iconic Voices <span class="footer-divider">/</span> Singers and Their Songs</span>
+            <a href="artists.html#credits">Sources &amp; photo credits</a>
+        </div>
+    </footer>
+</body>
+</html>
