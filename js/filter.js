@@ -1,12 +1,11 @@
-const artistFilter = document.querySelector("#artist-filter");
+const artistFilter= document.querySelector("#artist-filter");
 const favoritesOnly = document.querySelector("#favorites-only");
 const songs = document.querySelectorAll(".song");
-const songCount = document.querySelector("#song-count");
+const songCount= document.querySelector("#song-count");
 const emptyMessage = document.querySelector("#empty-message");
-const storageNote = document.querySelector("#storage-note");
+const storageNote= document.querySelector("#storage-note");
 const storageKey = "iconic-voices-favorites";
 let favorites = [];
-
 function loadFavorites() {
     try {
         const saved = JSON.parse(localStorage.getItem(storageKey));
@@ -15,7 +14,6 @@ function loadFavorites() {
         favorites = [];
     }
 }
-
 function saveFavorites() {
     try {
         localStorage.setItem(storageKey, JSON.stringify(favorites));
@@ -24,7 +22,6 @@ function saveFavorites() {
         storageNote.textContent = "Your browser can keep these favorites only until you leave this page.";
     }
 }
-
 function updateSongs() {
     let count = 0;
     for (const song of songs) {
@@ -53,7 +50,6 @@ function updateSongs() {
         emptyMessage.textContent = "No favorites in this selection. Turn off Favorites only to find a song to save, or choose another artist.";
     }
 }
-
 function toggleFavorite(song) {
     if (favorites.includes(song.id)) {
         favorites = favorites.filter(id => id !== song.id);
@@ -68,7 +64,6 @@ function toggleFavorite(song) {
         favoritesOnly.focus();
     }
 }
-
 loadFavorites();
 for (const song of songs) {
     const button = document.createElement("button");

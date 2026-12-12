@@ -2,7 +2,6 @@
 * {
     box-sizing: border-box;
 }
-
 body {
     margin: 0;
     background: #faf8f2;
@@ -11,13 +10,11 @@ body {
     font-size: 1rem;
     line-height: 1.55;
 }
-
 .wrap {
     width: 90%;
     max-width: 70rem;
     margin: 0 auto;
 }
-
 h1, h2, h3, p {
     margin: 0;
 }
@@ -136,7 +133,6 @@ footer {
     gap: 1.8rem;
     padding: 2.25rem 0;
 }
-
 .eyebrow, .artist-name {
     color: #913620;
     font-size: 0.84rem;
@@ -144,7 +140,6 @@ footer {
     letter-spacing: 0.08em;
     text-transform: uppercase;
 }
-
 .cover-title {
     margin: 0.55rem 0 1.25rem;
     font-size: 4.5rem;
@@ -160,7 +155,6 @@ footer {
     max-width: 35rem;
     font-size: 1.16rem;
 }
-
 .button {
     display: inline-block;
     margin-top: 1.4rem;
@@ -171,7 +165,6 @@ footer {
     font-weight: bold;
     text-decoration: none;
 }
-
 .button:hover {
     background: #89341f;
 }
@@ -192,7 +185,6 @@ footer {
     gap: 1.25rem;
     margin-top: 1.25rem;
 }
-
 .artist-card {
     display: flex;
     align-items: center;
@@ -200,7 +192,6 @@ footer {
     padding: 1rem;
     border: 1px solid #c8c0b1;
 }
-
 .artist-card img {
     width: 28%;
     max-width: 7.5rem;
@@ -209,25 +200,22 @@ footer {
     object-fit: cover;
     object-position: center 18%;
 }
-
 .artist-card a {
     color: #26241f;
     text-decoration-color: #ae452c;
     text-decoration-thickness: 1px;
 }
-
 .artist-card p {
     margin-top: 0.65rem;
     color: #4b473e;
 }
 
-/* Artist profiles */
+/* Artist profiless */
 .page-title {
     margin: 2.3rem 0 1.5rem;
     font-size: 3.5rem;
     letter-spacing: -0.055em;
 }
-
 .profile {
     display: grid;
     align-items: center;
@@ -236,7 +224,6 @@ footer {
     border-top: 1px solid #c8c0b1;
     scroll-margin-top: 1.3rem;
 }
-
 .profile img {
     width: 100%;
     max-width: 26rem;
@@ -245,21 +232,18 @@ footer {
     object-fit: cover;
     object-position: center 18%;
 }
-
 .profile h2 {
     margin: 0.45rem 0 1rem;
 }
 
 .profile p + p {
-    margin-top: 0.8rem;
-}
+    margin-top: 0.8rem;}
 
 .text-link {
     display: inline-block;
     margin-top: 0.85rem;
     font-weight: bold;
 }
-
 .credits {
     padding-top: 1.6rem;
     border-top: 1px solid #39362f;
@@ -285,7 +269,6 @@ footer {
     padding: 1rem 0;
     border-top: 1px solid #39362f;
 }
-
 .filter-bar label {
     display: inline-block;
     margin: 0.25rem 0.55rem 0.25rem 0;
@@ -302,9 +285,7 @@ select {
 }
 
 #song-count, .album {
-    color: #565047;
-}
-
+    color: #565047;}
 .song {
     display: grid;
     gap: 0.8rem;
@@ -373,12 +354,10 @@ select {
     nav {
         gap: 2rem;
     }
-
-    .artist-grid, .credits-grid {
+ .artist-grid, .credits-grid {
         grid-template-columns: 1fr 1fr;
     }
-
-    .profile {
+.profile {
         grid-template-columns: 1fr 1.6fr;
         gap: 2.25rem;
     }
